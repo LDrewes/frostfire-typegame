@@ -2,6 +2,10 @@
 
 Frostfire is een Nederlandstalig browserspel waarmee je blind leert typen: typen zonder naar je toetsenbord te kijken. Het Winterhart is gestolen. Samen met Vonk het hondje reis je door vijf winterwerelden, van het bevroren dorp tot het grote kerstfestival. Door de letters en woorden op je scherm te typen, speel je missies uit en kom je verder in het verhaal.
 
+![Een besneeuwd dorp met kerstlichtjes en noorderlicht](./public/assets/village.jpg)
+
+*In het bevroren dorp begint je avontuur.*
+
 - **Avontuur:** oefen stap voor stap nieuwe toetsen. Het toetsenbord op het scherm laat zien welke vinger bij welke toets hoort.
 - **Tempo:** typ korte verhalen en ontdek hoeveel woorden je per minuut typt en hoe nauwkeurig je bent. Je kunt je eigen scores terugzien en vergelijken met andere spelers op dezelfde installatie.
 - **Dagbonus:** haal een level of rond een tempochallenge af en klik op het cadeau-icoon (🎁). Elk profiel kan één cadeau per dag ophalen, bijvoorbeeld een sjaal voor Vonk. Een nieuwe dag begint om middernacht Nederlandse tijd. Je krijgt eerst spullen die je nog niet hebt. Via **Uitrusting** kun je kiezen wat Vonk draagt.
@@ -40,6 +44,12 @@ Frostfire bewaart je profielen, voortgang, instellingen, temposcores en cadeaus 
 1. Open [de oude spelpagina](./index.html) rechtstreeks als lokaal bestand, op dezelfde locatie en in dezelfde browser waarin je de oude versie speelde.
 2. Klik op **Exporteer oude profielen**. Je krijgt een bestand met de naam `frostfire-profielen.json`.
 3. Open de nieuwe versie via het adres in de terminal. Kies **Spelers → Voortgang uit de oude game importeren** en selecteer het bestand. De oude profielen worden toegevoegd zonder je huidige profielen te overschrijven.
+
+## De wereldkaart
+
+![Kaart met het bevroren dorp, het noorderlichtbos, de ijsgrotten, het winterstadion en het kerstfestival](./public/assets/winter-map.jpg)
+
+*In het spel zie je via **Wereldkaart** welke gebieden je al hebt vrijgespeeld.*
 
 ## Voor ontwikkelaars
 
