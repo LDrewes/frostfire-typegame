@@ -1,0 +1,12 @@
+[
+  {"id":"aurora-parka","slot":"dailyOutfit","label":"Poolnacht-parka","color":"#887eea"},
+  {"id":"cranberry-coat","slot":"dailyOutfit","label":"Veenbesjas","color":"#e36a8e"},
+  {"id":"glacier-jacket","slot":"dailyOutfit","label":"Gletsjerjas","color":"#6dd5ed"},
+  {"id":"gold-scarf","slot":"accessory","label":"Gouden sjaal","color":"#ffd47d"},
+  {"id":"berry-scarf","slot":"accessory","label":"Veenbessensjaal","color":"#ff8fae"},
+  {"id":"mint-scarf","slot":"accessory","label":"IJsmintsjaal","color":"#78efca"},
+  {"id":"fox-ribbon","slot":"foxAccessory","label":"Strik voor Vonk","color":"#ec8aba"},
+  {"id":"fox-bell","slot":"foxAccessory","label":"Kerstbel voor Vonk","color":"#ffce77"},
+  {"id":"fox-scarf","slot":"foxAccessory","label":"IJssjaal voor Vonk","color":"#85e8ff"},
+  {"id":"vonk-christmas-suit","slot":"foxAccessory","label":"Kerstpakje voor Vonk","color":"#d44950"}
+]

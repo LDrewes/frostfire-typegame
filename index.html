@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Frostfire – oude profielen exporteren</title>
+  <style>
+    :root {color-scheme:dark;font:16px/1.6 system-ui,sans-serif;background:#0b1528;color:#f5f8ff}
+    main {width:min(640px,calc(100% - 32px));margin:12vh auto;padding:25px;border:1px solid #42657b;border-radius:16px;background:#172439}
+    h1 {line-height:1.13}
+    a {color:#b6f3ed}
+    button {padding:10px 14px;border:0;border-radius:8px;background:#ffd193;color:#182032;font:700 1rem system-ui;cursor:pointer}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Neem je Frostfire-profielen mee</h1>
+    <p>Deze pagina kan de voortgang van de oude versie uitlezen. Open haar in dezelfde browser waarin je speelde. Je oude voortgang wordt niet gewijzigd.</p>
+    <button id="export" type="button">Exporteer oude profielen</button>
+    <p id="status" role="status"></p>
+    <p>Open daarna de <a href="http://127.0.0.1:3000">nieuwe Frostfire-game</a> en kies bij <strong>Spelers</strong> het gedownloade exportbestand.</p>
+  </main>
+  <script>
+    function read(key) {
+      try { return JSON.parse(localStorage.getItem(key)); } catch { return null; }
+    }
+    document.querySelector("#export").addEventListener("click", () => {
+      const index = read("frostfire-profiles-v1");
+      const ids = new Set(["original", ...(Array.isArray(index) ? index : [])]);
+      const profiles = [];
+      for (const id of ids) {
+        const key = "frostfire-profile-v1:" + id;
+        const keys = [key, key+"-reserve"];
+        if(id==="original") keys.push("frostfire-save-v1", "frostfire-save-v1-reserve");
+        const record = keys.map(read).find(value => value?.version===1);
+        if (record) profiles.push({id, record});
+      }
+      const status = document.querySelector("#status");
+      if (!profiles.length) {
+        status.textContent = "In deze browser zijn geen oude Frostfire-profielen gevonden.";
+        return;
+      }
+      const file = new Blob([JSON.stringify({format:"frostfire-profiles-v1", profiles})], {type:"application/json"});
+      const url = URL.createObjectURL(file);
+      const link = document.createElement("a");
+      link.href=url;link.download="frostfire-profielen.json";document.body.append(link);link.click();link.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      status.textContent = profiles.length+" profiel(en) geëxporteerd.";
+    });
+  </script>
+</body>
+</html>

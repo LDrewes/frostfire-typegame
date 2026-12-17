@@ -1,0 +1,11 @@
+# Dependencies and Next.js build output
+node_modules/
+.next/
+
+# Local database and environment settings
+data/
+.env*
+
+# Local logs and macOS metadata
+npm-debug.log*
+.DS_Store
